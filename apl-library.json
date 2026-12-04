@@ -1,0 +1,20 @@
+{
+  "name": "telesign",
+  "package": "telesign",
+  "version": "1.0.0",
+  "title": "مكتبة telesign — مكتبة telesign للغة APL للغة APL",
+  "description": "مكتبة telesign للغة APL. كلمات عربية للغة APL تلف حزمة telesign.",
+  "entry": "telesign_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telesign"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "telesign"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-telesign"
+}
