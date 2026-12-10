@@ -3,7 +3,7 @@
  "package": "telesign",
  "version": "1.0.0",
  "title": "مكتبة telesign للغة APL",
- "description": "مكتبة telesign للغة APL. كلمات عربية للغة APL تلف حزمة telesign.",
+ "description": "إرسال رسائل والتحقّق من الأرقام عبر TeleSign بأسماء عربية: الطلبات والنتائج.",
  "entry": "telesign_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
