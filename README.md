@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة telesign للغة APL
 
 مكتبة telesign للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `telesign`.
